@@ -1,0 +1,16 @@
+{
+  "name": "changelog",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The announcements of the releases of OctoLab's products.",
+  "scripts": {
+    "check": "changelog-action check"
+  },
+  "devDependencies": {
+    "changelog-action": "github:octomation/changelog-action#8fe00c7879e1349929441f8e6fbe4f65b1590d7c"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

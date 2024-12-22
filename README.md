@@ -12,6 +12,19 @@ The announcements of the releases of OctoLab's products, served at [changelog.oc
 
 A record follows the schema of the action, `schema/changelog.cue`: the action owns the contract, and this repository follows it. An announcement written before a project used the action says so with `publisher: "manual"`.
 
+## Who may publish
+
+- **The registry.** The organization variable `PUB_CHANGELOG` holds a JSON object of project name to repository id, and it is shared with this repository alone. The action reads it before it writes: a project that is not there is refused, and the refusal prints the command that admits it. A name belongs to one repository for good.
+- **The app.** A release workflow writes here with a token of the GitHub App that is installed on this repository with Contents: write and Variables: read.
+- **The check.** `package.json` pins the action as a development dependency, and with it the schema and the command that checks the records:
+
+  ```sh
+  npm ci
+  PUB_CHANGELOG='{"<project>":<repository id>}' npm run check -- --gate required
+  ```
+
+  It holds every record against the schema of its type, and then what the schema cannot see: the directory and its files, the picture, one repository per project, and that the registry admits whoever published. The workflow runs it before the build, so a record that breaks a rule is never deployed.
+
 ## The site
 
 The pages are made by the build of [octolab/hugs](https://github.com/octolab/hugs), the one that also builds [hugs.octolab.net](https://hugs.octolab.net/). It gives every announcement a page, every project its story, and each of them a twin for an agent: `index.md` and `index.json` in the same folder, with an Atom feed of everything.
@@ -21,6 +34,6 @@ git clone https://github.com/octolab/hugs .hugs
 node .hugs/hub/build.mjs --site changelog --records changelog --out dist
 ```
 
-Node 22 or newer is enough. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) does the same after every push that changes a record, and deploys the result to GitHub Pages. A change of the build itself reaches this site at the next record, or when the workflow is run by hand.
+Node 22 or newer is enough. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks the records, does the same after every push that changes a record, and deploys the result to GitHub Pages. A change of the build itself reaches this site at the next record, or when the workflow is run by hand.
 
 An empty `changelog/` stops the build: what is deployed stays until there is an announcement to tell.

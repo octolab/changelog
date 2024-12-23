@@ -8,18 +8,20 @@ on:
       - package.json
       - package-lock.json
       - .github/workflows/pages.yml
+  pull_request:
+    paths:
+      - changelog/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/pages.yml
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: pages
-  cancel-in-progress: false
-
-env:
-  # The build of the site lives in octolab/hugs and is taken at this ref.
-  HUGS_REF: main
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -32,14 +34,6 @@ jobs:
       - name: Checkout the records
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: false
-
-      - name: Checkout the build
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: octolab/hugs
-          ref: ${{ env.HUGS_REF }}
-          path: .hugs
           persist-credentials: false
 
       - name: Set up Node
@@ -59,11 +53,19 @@ jobs:
       - name: Check the records
         run: npm run check -- --gate required
 
-      # An empty changelog/ stops here, and what is deployed stays.
+      # The build of the site is the action of octolab/hugs, pinned by the
+      # commit of its tag: a new build comes as a pull request of Dependabot,
+      # and this job builds the site with it before anything is deployed. An
+      # empty changelog/ stops here, and what is deployed stays.
       - name: Build the site
-        run: node .hugs/hub/build.mjs --site changelog --records changelog --out dist
+        uses: octolab/hugs@9781d6771581278b738eead47a8e3c2b8ef709aa # v0.1.0
+        with:
+          site: changelog
+          records: changelog
+          out: dist
 
       - name: Upload the site
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
@@ -71,6 +73,7 @@ jobs:
   deploy:
     name: Deploy
     needs: build
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: write

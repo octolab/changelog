@@ -30,10 +30,10 @@ A record follows the schema of the action, `schema/changelog.cue`: the action ow
 The pages are made by the build of [octolab/hugs](https://github.com/octolab/hugs), the one that also builds [hugs.octolab.net](https://hugs.octolab.net/). It gives every announcement a page, every project its story, and each of them a twin for an agent: `index.md` and `index.json` in the same folder, with an Atom feed of everything.
 
 ```sh
-git clone https://github.com/octolab/hugs .hugs
+git clone --branch v0.1.0 https://github.com/octolab/hugs .hugs
 node .hugs/hub/build.mjs --site changelog --records changelog --out dist
 ```
 
-Node 22 or newer is enough. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks the records, does the same after every push that changes a record, and deploys the result to GitHub Pages. A change of the build itself reaches this site at the next record, or when the workflow is run by hand.
+Node 22 or newer is enough. Take the tag the workflow pins. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) checks the records and builds the site with the action of octolab/hugs, pinned by the commit of a tag; it does so for every pull request and after every push that changes a record, and deploys the result to GitHub Pages after a push. A new build of Hugs reaches this site as a pull request of Dependabot that moves the pin, and the site it builds is checked there before it is deployed.
 
 An empty `changelog/` stops the build: what is deployed stays until there is an announcement to tell.

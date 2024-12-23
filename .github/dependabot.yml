@@ -7,6 +7,9 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+        # The build of the site comes alone: its pull request shows the site
+        # it builds, apart from the other actions.
+        exclude-patterns: ["octolab/hugs"]
 
   # changelog-action: the schema of a record and the check of the records.
   - package-ecosystem: npm

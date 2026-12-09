@@ -61,7 +61,7 @@ jobs:
       # comes as a pull request of Dependabot, which builds the site with it
       # before anything is deployed.
       - name: Check the showcase
-        uses: octolab/hugs@0bdfa3a972252ca5997881c3bacbfdb829b49253 # v0.1.0
+        uses: octolab/hugs@f0940a33c19fc6de93fe43b35306fcff6b87c356 # v0.1.0
         with:
           command: check
           root: .
@@ -72,7 +72,7 @@ jobs:
       # reads it yet. A build that fails writes nothing, and what is deployed
       # stays.
       - name: Build the site
-        uses: octolab/hugs@0bdfa3a972252ca5997881c3bacbfdb829b49253 # v0.1.0
+        uses: octolab/hugs@f0940a33c19fc6de93fe43b35306fcff6b87c356 # v0.1.0
         with:
           command: build
           root: .

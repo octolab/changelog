@@ -4,13 +4,15 @@ on:
   push:
     branches: [main]
     paths:
-      - changelog/**
+      - history/**
+      - hugs.json
       - package.json
       - package-lock.json
       - .github/workflows/pages.yml
   pull_request:
     paths:
-      - changelog/**
+      - history/**
+      - hugs.json
       - package.json
       - package-lock.json
       - .github/workflows/pages.yml
@@ -28,10 +30,10 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     env:
-      # Project name to repository id: who may publish a record here.
+      # Project name to repository id: who may publish an announcement here.
       PUB_CHANGELOG: ${{ vars.PUB_CHANGELOG }}
     steps:
-      - name: Checkout the records
+      - name: Checkout the announcements
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -41,34 +43,47 @@ jobs:
         with:
           node-version: 24
 
-      # The check is the command of the action that writes the records: every
-      # record against the schema of its type, then what the schema cannot
-      # see: the directory and its files, the picture, one repository per
-      # project, and that PUB_CHANGELOG admits whoever published. --gate
-      # required fails without the variable. A record that breaks a rule
-      # stops here, and what is deployed stays.
+      # The check of the announcements is the command of the action that
+      # writes them: every announcement against the contract, then what the
+      # contract cannot see: its place under history/, its picture, one
+      # repository per project, and that PUB_CHANGELOG admits whoever
+      # published. --gate required fails without the variable. An
+      # announcement that breaks a rule stops here, and what is deployed stays.
       - name: Install the check
         run: npm ci
 
-      - name: Check the records
+      - name: Check the announcements
         run: npm run check -- --gate required
 
-      # The build of the site is the action of octolab/hugs, pinned by the
-      # commit of its tag: a new build comes as a pull request of Dependabot,
-      # and this job builds the site with it before anything is deployed. An
-      # empty changelog/ stops here, and what is deployed stays.
-      - name: Build the site
-        uses: octolab/hugs@9781d6771581278b738eead47a8e3c2b8ef709aa # v0.1.0
+      # Hugs checks the showcase against its contract: hugs.json, no trace of
+      # the earlier contract, every announcement and the picture it names.
+      # It is pinned by the commit of a tag, as the build below: a new version
+      # comes as a pull request of Dependabot, which builds the site with it
+      # before anything is deployed.
+      - name: Check the showcase
+        uses: octolab/hugs@0bdfa3a972252ca5997881c3bacbfdb829b49253 # v0.1.0
         with:
-          site: changelog
-          records: changelog
-          out: dist
+          command: check
+          root: .
+
+      # The site, by the type and the site of hugs.json and the sites of the
+      # family in the lock Hugs carries. The manifest lists every file of the
+      # site by its address, with its SHA-256; no check of the deployment
+      # reads it yet. A build that fails writes nothing, and what is deployed
+      # stays.
+      - name: Build the site
+        uses: octolab/hugs@0bdfa3a972252ca5997881c3bacbfdb829b49253 # v0.1.0
+        with:
+          command: build
+          root: .
+          out: _site
+          manifest: ${{ runner.temp }}/manifest.json
 
       - name: Upload the site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: dist
+          path: _site
 
   deploy:
     name: Deploy

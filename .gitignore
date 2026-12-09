@@ -1,4 +1,4 @@
 /.agents/
 /.hugs/
-/dist/
+/_site/
 /node_modules/

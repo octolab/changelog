@@ -11,7 +11,7 @@ updates:
         # it builds, apart from the other actions.
         exclude-patterns: ["octolab/hugs"]
 
-  # changelog-action: the schema of a record and the check of the records.
+  # changelog-action: the check of the announcements and of who may publish them.
   - package-ecosystem: npm
     directory: /
     schedule:

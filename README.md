@@ -1,4 +1,4 @@
-# 🆕 Changelog
+# 📣 Changelog
 
 > What OctoLab's products shipped, and when.
 

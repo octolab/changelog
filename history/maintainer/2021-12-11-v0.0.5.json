@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "maintainer",
+    "emoji": "👨‍🔧",
+    "about": "Contribution assistant for open-source projects.",
+    "url": "https://maintainer.octolab.org/",
+    "kind": "cli"
+  },
+  "repository": "octomation/maintainer",
+  "repository_id": 325270885,
+  "tag": "v0.0.5",
+  "sha": "6ffa2bdb8639ae60b85e998a02203394d3913d03",
+  "milestone": null,
+  "published_at": "2021-12-11T21:52:36Z",
+  "slogan": "Native builds for Apple Silicon and ARM Linux",
+  "description": "Release builds now come for arm64 on macOS and Linux next to x86-64, and the install script picks them up; 32-bit builds are dropped.",
+  "links": {
+    "release": "https://github.com/octomation/maintainer/releases/tag/v0.0.5",
+    "notes": null,
+    "page": null
+  },
+  "thumb": null,
+  "written_by": "manual",
+  "neighbors": []
+}

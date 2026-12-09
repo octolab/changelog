@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "sparkle-service",
+    "emoji": "✨",
+    "about": "Sparkle service.",
+    "url": "https://withsparkle.github.io/service/",
+    "kind": "service"
+  },
+  "repository": "withsparkle/service",
+  "repository_id": 702211960,
+  "tag": "v0.2.2",
+  "sha": "ab88638c1619909d9e462c2af4dd9aabc6096753",
+  "milestone": null,
+  "published_at": "2023-10-31T13:25:24Z",
+  "slogan": "Daily note links that point to the right days",
+  "description": "The prev and next links in daily notes no longer shift the note's date as a side effect, and reading file timestamps works on Linux.",
+  "links": {
+    "release": "https://github.com/withsparkle/service/releases/tag/v0.2.2",
+    "notes": null,
+    "page": null
+  },
+  "thumb": null,
+  "written_by": "manual",
+  "neighbors": []
+}

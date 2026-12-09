@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "sparkle-service",
+    "emoji": "✨",
+    "about": "Sparkle service.",
+    "url": "https://withsparkle.github.io/service/",
+    "kind": "service"
+  },
+  "repository": "withsparkle/service",
+  "repository_id": 702211960,
+  "tag": "v0.1.0",
+  "sha": "a456fdc970a71c7df543f0a7df65fbf66d80740a",
+  "milestone": null,
+  "published_at": "2023-10-25T19:16:10Z",
+  "slogan": "Daily notes for Obsidian, made and linked",
+  "description": "Sparkle supports the Obsidian Daily notes plugin: sparklectl stream diary make creates daily notes for the dates from --since to --until and links them together, and --rewrite overwrites existing files.",
+  "links": {
+    "release": "https://github.com/withsparkle/service/releases/tag/v0.1.0",
+    "notes": null,
+    "page": null
+  },
+  "thumb": null,
+  "written_by": "manual",
+  "neighbors": []
+}

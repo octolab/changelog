@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.3.2",
+  "sha": "b42f9d8ddf2570fd624a9f534004c5679cf9e7f3",
+  "milestone": null,
+  "published_at": "2026-12-07T09:31:18Z",
+  "slogan": "Safer revoke, honest links, a working cd.yml",
+  "description": null,
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.3.2",
+    "notes": "https://skills-action.octolab.org/changelog/v0.3.2/",
+    "page": null
+  },
+  "thumb": "2026-12-07-v0.3.2.png",
+  "written_by": "octomation/changelog-action@v0.2.0",
+  "neighbors": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.3.3",
+  "sha": "f8faf397961cf17d88179b8bc2a3b867888a15f2",
+  "milestone": null,
+  "published_at": "2026-12-08T09:22:59Z",
+  "slogan": "One contract for every hub",
+  "description": null,
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.3.3",
+    "notes": "https://skills-action.octolab.org/changelog/v0.3.3/",
+    "page": null
+  },
+  "thumb": "2026-12-08-v0.3.3.png",
+  "written_by": "octomation/changelog-action@v0.2.1",
+  "neighbors": []
+}

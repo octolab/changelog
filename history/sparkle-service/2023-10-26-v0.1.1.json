@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "sparkle-service",
+    "emoji": "✨",
+    "about": "Sparkle service.",
+    "url": "https://withsparkle.github.io/service/",
+    "kind": "service"
+  },
+  "repository": "withsparkle/service",
+  "repository_id": 702211960,
+  "tag": "v0.1.1",
+  "sha": "e4788b6af46370afd5183205244a161ba79d59b3",
+  "milestone": null,
+  "published_at": "2023-10-26T11:32:07Z",
+  "slogan": "One sparkle binary for server and client",
+  "description": "Sparkle ships one binary instead of two: sparkle server run, sparkle client whoami, and sparkle stream diary make replace the separate sparkle and sparklectl commands.",
+  "links": {
+    "release": "https://github.com/withsparkle/service/releases/tag/v0.1.1",
+    "notes": null,
+    "page": null
+  },
+  "thumb": null,
+  "written_by": "manual",
+  "neighbors": []
+}

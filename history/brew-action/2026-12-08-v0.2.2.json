@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.2.2",
+  "sha": "fd0f66f4aa3cefdc9d848dc5bf0db2be336e9abe",
+  "milestone": null,
+  "published_at": "2026-12-08T09:33:54Z",
+  "slogan": "One vocabulary for every hub action",
+  "description": "The outputs speak the vocabulary every hub action shares, a draft or prerelease release is a green skip, the links input follows the rules every hub shares, and the minimal cd.yml creates the release the hub job needs.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.2.2",
+    "notes": "https://brew-action.octolab.org/changelog/v0.2.2/",
+    "page": null
+  },
+  "thumb": "2026-12-08-v0.2.2.png",
+  "written_by": "octomation/changelog-action@v0.2.1",
+  "neighbors": []
+}

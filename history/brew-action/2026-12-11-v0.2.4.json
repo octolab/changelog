@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.2.4",
+  "sha": "875c5f8cd97f4e3fba192fbae00fa95d36ce2cc1",
+  "milestone": null,
+  "published_at": "2026-12-11T10:47:14Z",
+  "slogan": "Facts in the tap, the commands on its site",
+  "description": "The tap keeps facts by contract 1 of Hugs, and the site of the tap makes the page and every brew command from them. The card names its type and its writer and keeps no link; the file of a version keeps no command; link gives one #BrewRef; publish writes only into a tap whose hugs.json takes contract 1, and the tap is the one the workflow names.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.2.4",
+    "notes": "https://brew-action.octolab.org/changelog/v0.2.4/",
+    "page": null
+  },
+  "thumb": "2026-12-11-v0.2.4.png",
+  "written_by": "octomation/changelog-action@v0.2.2",
+  "neighbors": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": null
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.1.0",
+  "sha": "f0940a33c19fc6de93fe43b35306fcff6b87c356",
+  "milestone": null,
+  "published_at": "2026-12-11T11:31:14Z",
+  "slogan": "One contract for every showcase",
+  "description": "The first release of contract 1 of Hugs, one CUE package that every channel action and every showcase share; a showcase declares its type and site in hugs.json, its records carry facts only, and Hugs checks them and builds its site, its neighbours' addresses and its commands from them.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.1.0",
+    "notes": "https://hugs.octolab.net/changelog/v0.1.0/",
+    "page": null
+  },
+  "thumb": "2026-12-11-v0.1.0.png",
+  "written_by": "octomation/changelog-action@v0.2.2",
+  "neighbors": []
+}

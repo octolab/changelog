@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.2.3",
+  "sha": "f270d1f014ac1c00367b720bd172a64666a95a92",
+  "milestone": null,
+  "published_at": "2026-12-11T10:43:12Z",
+  "slogan": "Facts by the contract of Hugs",
+  "description": "The action writes facts by contract 1 of Hugs. The card lives in catalog/<name>/index.json with type and written_by, its neighbors are the refs of the other channels, and neither it nor the version file carries a page or a command. publish reads hugs.json of the showcase first. A breaking patch of v0.2.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.2.3",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.2.3/",
+    "page": null
+  },
+  "thumb": "2026-12-11-v0.2.3.png",
+  "written_by": "octomation/changelog-action@v0.2.2",
+  "neighbors": []
+}

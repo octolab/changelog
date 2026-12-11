@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.3.4",
+  "sha": "ffeff48e576ee16f8bd025bfabfec54b286fbb85",
+  "milestone": null,
+  "published_at": "2026-12-11T10:19:11Z",
+  "slogan": "Facts by the contract of Hugs",
+  "description": "The card of a tool and the file of each version are facts by contract 1 of Hugs: no addresses and no install commands, which Hugs builds. publish writes only to a showcase whose hugs.json accepts the contract, link gives #SkillsRef, and the neighbours are the array of the links of the release.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.3.4",
+    "notes": "https://skills-action.octolab.org/changelog/v0.3.4/",
+    "page": null
+  },
+  "thumb": "2026-12-11-v0.3.4.png",
+  "written_by": "octomation/changelog-action@v0.2.2",
+  "neighbors": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "install-action",
+    "emoji": "\ud83d\udce6",
+    "about": "Publishes the curl installer of a release.",
+    "url": "https://install-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/install-action",
+  "repository_id": 1474013747,
+  "tag": "v0.4.0",
+  "sha": "c6dd7d69429b2f4bfb6d6397e24e17f6bab6e5d8",
+  "milestone": null,
+  "published_at": "2026-12-14T14:21:16Z",
+  "slogan": "The gate admits repositories, not names",
+  "description": "PUB_INSTALL admits publishers by their repository id, {\"<repository id>\": \"owner/repo\"}, and holds no installer names. An installer name belongs to one repository by the catalog's ownership.yml; the first publication claims a name there, publish refuses a name another repository holds. The check reads no gate; revoke leaves the gate and the names.",
+  "links": {
+    "release": "https://github.com/octomation/install-action/releases/tag/v0.4.0",
+    "notes": "https://install-action.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-14-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

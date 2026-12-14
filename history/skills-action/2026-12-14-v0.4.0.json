@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.0",
+  "sha": "59518b4be55050f7b8e7e92fcb1a104b022c54d8",
+  "milestone": null,
+  "published_at": "2026-12-14T13:37:31Z",
+  "slogan": "The gate admits publishers",
+  "description": "The gate PUB_SKILLS admits publishers by repository id, {\"<repository id>\": \"owner/repo\"}, and holds no names; a plugin name belongs to the repository of its line in the showcase's ownership.yml, and a skill name is unique inside its plugin only. Breaking: the form of the gate changes, and the showcase holds ownership.yml.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.0",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-14-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.3.0",
+  "sha": "0a5df22ca9608a76a20a15f7a73294629a96e519",
+  "milestone": null,
+  "published_at": "2026-12-14T15:42:11Z",
+  "slogan": "The gate admits repositories by id",
+  "description": "PUB_BREW is now an object of repository id to owner/repo and admits a repository to publish, whatever Formulae and Casks it has; which repository a name belongs to is the tap's own rule, its ownership.yml, a line per name that the first publication claims and catalog-check holds the records to.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.3.0",
+    "notes": "https://brew-action.octolab.org/changelog/v0.3.0/",
+    "page": null
+  },
+  "thumb": "2026-12-14-v0.3.0.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

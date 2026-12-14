@@ -6,6 +6,7 @@ on:
     paths:
       - history/**
       - hugs.json
+      - ownership.yml
       - package.json
       - package-lock.json
       - .github/workflows/pages.yml
@@ -13,6 +14,7 @@ on:
     paths:
       - history/**
       - hugs.json
+      - ownership.yml
       - package.json
       - package-lock.json
       - .github/workflows/pages.yml
@@ -29,9 +31,6 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
-    env:
-      # Project name to repository id: who may publish an announcement here.
-      PUB_CHANGELOG: ${{ vars.PUB_CHANGELOG }}
     steps:
       - name: Checkout the announcements
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -45,15 +44,15 @@ jobs:
 
       # The check of the announcements is the command of the action that
       # writes them: every announcement against the contract, then what the
-      # contract cannot see: its place under history/, its picture, one
-      # repository per project, and that PUB_CHANGELOG admits whoever
-      # published. --gate required fails without the variable. An
-      # announcement that breaks a rule stops here, and what is deployed stays.
+      # contract cannot see: its place under history/, its picture, and one
+      # repository per project name. Who may publish is decided when the
+      # action writes, not here. An announcement that breaks a rule stops
+      # here, and what is deployed stays.
       - name: Install the check
         run: npm ci
 
       - name: Check the announcements
-        run: npm run check -- --gate required
+        run: npm run check
 
       # Hugs checks the showcase against its contract: hugs.json, no trace of
       # the earlier contract, every announcement and the picture it names.

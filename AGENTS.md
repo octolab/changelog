@@ -8,6 +8,7 @@ This repository is the changelog of OctoLab: the announcements of the releases o
 | --- | --- | --- |
 | `hugs.json` | by hand | `#Showcase` of the contract of Hugs: `schema: 1`, `type: "changelog"`, the site. The action refuses to write when it is missing, of another type, or older than its contract |
 | `history/<project>/<day>-<key>.json` | changelog-action, in a project's release (`publish`); by hand | One announcement, `#ChangelogVersion` of the contract. `<project>` is `project.name`, `<day>` the UTC day of `published_at`, `<key>` the tag, the milestone or `revived`. The action writes `kind: "release"` and `written_by: "octomation/changelog-action@vX.Y.Z"`; a hand-written one says `written_by: "manual"` |
+| `ownership.yml` | changelog-action, at the first publication of a project; by hand | The names this showcase holds: one line per project, `<name>: {"<repository id>": "owner/repo"}`, sorted bytewise by name, nothing else, a final newline. The action claims a free name in the commit of its first announcement and rewrites a stale label; a maintainer reserves a name by adding its line, and only removing a line frees a name. One repository may hold several projects |
 | `history/<project>/<day>-<key>.png` | the same | The picture of the announcement, named by its `thumb`; `thumb` is `null` when there is none |
 | `package.json`, `package-lock.json` | by hand | Pin changelog-action, whose package ships the check of the announcements |
 | `.github/workflows/pages.yml` | by hand | Checks, builds and deploys; pins Hugs by the commit of a tag |
@@ -16,7 +17,7 @@ An announcement holds facts, never an address of a page or a command. A release 
 
 ## Who checks what
 
-- **changelog-action** (`npm run check -- --gate required`): every announcement against the contract, its place under `history/`, its picture (PNG, 2400×1260 or 1200×630, at most 2 MiB), one repository per project name, and that `PUB_CHANGELOG` admits every announcement that is not `manual`.
+- **changelog-action** (`npm run check`): every announcement against the contract, its place under `history/`, its picture (PNG, 2400×1260 or 1200×630, at most 2 MiB), and `ownership.yml`: its grammar, a line for every project with announcements (a project without one fails at once), and every announcement, hand-written ones too, of the repository id on its project's line. `PUB_CHANGELOG` only admits publishers when the action writes; no check here reads it, and it never reads `ownership.yml`.
 - **Hugs** (`check`, then `build`): `hugs.json`, no trace of the earlier contract (`changelog/`, `publisher`, `link`), every announcement against the contract, and the files it names; then the site, with a page per project at `/catalog/<project>/` and per announcement at `/catalog/<project>/<day>-<key>/`, their twins and the feed.
 
 The first failure stops the workflow, and what is deployed stays.
@@ -28,7 +29,7 @@ Node 22 or newer, on macOS or Linux; both checks run `cue` v0.18.0, from `PATH` 
 ```sh
 export HUGS=<checkout>
 npm ci
-PUB_CHANGELOG='{"<project>":<repository id>}' npm run check -- --gate required
+npm run check
 node "$HUGS/hub/hugs.mjs" check --root . --repository octolab/changelog
 npm run build   # writes _site/
 node "$HUGS/hub/serve.mjs" --dir _site

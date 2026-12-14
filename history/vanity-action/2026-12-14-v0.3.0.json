@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.3.0",
+  "sha": "45cf5bd1e76b59b7d067b9b1f4ff9b735d84bb0d",
+  "milestone": null,
+  "published_at": "2026-12-14T14:51:10Z",
+  "slogan": "The gate admits repositories, not names",
+  "description": "PUB_VANITY admits publishers by their repository id, {\"<repository id>\": \"owner/repo\"}, and holds no module names. A name belongs to one repository by ownership.yml of the showcase, claimed by the first publication and held by vet. vet no longer reads PUB_VANITY, describe takes no --gate, and revoke leaves the gate and the names alone. A new minor, since it breaks.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.3.0",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.3.0/",
+    "page": null
+  },
+  "thumb": "2026-12-14-v0.3.0.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

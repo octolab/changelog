@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.3.0",
+  "sha": "230aef0dbe4a5a0ac39b7c77bf61ba1782e08988",
+  "milestone": null,
+  "published_at": "2026-12-14T13:29:00Z",
+  "slogan": "The gate admits repositories by id",
+  "description": "PUB_CHANGELOG is now an object of repository id to owner/repo and admits a repository to publish, whatever project it announces; ownership.yml of the changelog repository binds each name to one repository, and its check reads no variable.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.3.0",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.3.0/",
+    "page": null
+  },
+  "thumb": "2026-12-14-v0.3.0.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

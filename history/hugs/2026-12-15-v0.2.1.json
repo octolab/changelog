@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": null
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.2.1",
+  "sha": "a8972ac07416e10354f48da55a2f9a7ff7e80657",
+  "milestone": null,
+  "published_at": "2026-12-15T14:46:37Z",
+  "slogan": "An agent skill for the whole domain",
+  "description": "Hugs ships its own agent skill, hugs-it, a plugin of the OctoLab skills showcase published on every release: it deploys a family of showcases with ownership.yml and the guard of the deploy, keeps it moving, reads the refusals of the actions, of the check and of the guard, and knows the gates that admit publishers as {\"<repository id>\": \"owner/repo\"}.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.2.1",
+    "notes": "https://hugs.octolab.net/changelog/v0.2.1/",
+    "page": null
+  },
+  "thumb": "2026-12-15-v0.2.1.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

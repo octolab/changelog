@@ -11,7 +11,7 @@ This repository is the changelog of OctoLab: the announcements of the releases o
 | `ownership.yml` | changelog-action, at the first publication of a project; by hand | The names this showcase holds: one line per project, `<name>: {"<repository id>": "owner/repo"}`, sorted bytewise by name, nothing else, a final newline. The action claims a free name in the commit of its first announcement and rewrites a stale label; a maintainer reserves a name by adding its line, and only removing a line frees a name. One repository may hold several projects |
 | `history/<project>/<day>-<key>.png` | the same | The picture of the announcement, named by its `thumb`; `thumb` is `null` when there is none |
 | `package.json`, `package-lock.json` | by hand | Pin changelog-action, whose package ships the check of the announcements |
-| `.github/workflows/pages.yml` | by hand | Checks, builds and deploys; pins Hugs by the commit of a tag |
+| `.github/workflows/pages.yml` | by hand | Checks, builds, guards and deploys; pins Hugs by the commit of a tag, every step pins the same commit |
 
 An announcement holds facts, never an address of a page or a command. A release has `tag` and `sha` and `milestone: null`; a `milestone` has its kebab-case key in `milestone`; a `milestone` or a `revival` has `tag`, `sha`, `links.release` and `links.notes` set to `null`. Every key is required, `null` where unknown; `neighbors` is the list of the project's other channels as the publisher passed them, `[]` in a hand-written one. An announcement the action wrote is not edited here, but to take it over when a publisher ends (`written_by: "manual"`).
 
@@ -21,6 +21,8 @@ An announcement holds facts, never an address of a page or a command. A release 
 - **Hugs** (`check`, then `build`): `hugs.json`, no trace of the earlier contract (`changelog/`, `publisher`, `link`), every announcement against the contract, and the files it names; then the site, with a page per project at `/catalog/<project>/` and per announcement at `/catalog/<project>/<day>-<key>/`, their twins and the feed.
 
 The first failure stops the workflow, and what is deployed stays.
+
+The guard of the deploy is Hugs's too (`command: guard`), the last step before the deploy in the job `deploy`, so a re-run of an old run's deploy job runs it again. It refuses a commit other than the one of the run's event, one not on `main`, one behind the live site (the last successful `github-pages` deployment) or diverged from it unless it is the head of `main` (a rewound or rewritten `main` deploys with a warning), and any build once a successful deployment was created after its run started. It holds while the deploys take turns in one concurrency group that cancels nothing and keeps up to 100 runs waiting (`queue: max`). A run made before the guard can still be re-run with its own workflow file for 30 days. This repository keeps no copy of it. It also holds the build to every newer deployment that may have gone live, and refuses an artifact of an earlier attempt (re-run all jobs); the full rules and the way out are in octolab/hugs, `hub/README.md`.
 
 ## Check and build
 

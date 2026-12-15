@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.3.1",
+  "sha": "f8c77b1c0667bc560e191a22fac74c1694a422ad",
+  "milestone": null,
+  "published_at": "2026-12-15T14:42:36Z",
+  "slogan": "A skill connects the changelog",
+  "description": "The skill of the action connects a project to a changelog of Hugs in one run, changelog-action preview checks the next announcement and the name in ownership.yml from the working copy, and the action publishes its own skill to the skills hub.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.3.1",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.3.1/",
+    "page": null
+  },
+  "thumb": "2026-12-15-v0.3.1.png",
+  "written_by": "octomation/changelog-action@v0.3.1",
+  "neighbors": []
+}

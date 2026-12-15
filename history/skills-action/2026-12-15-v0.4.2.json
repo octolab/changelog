@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.2",
+  "sha": "29634f64e3f9f2a28d711b007535447c71a56b2d",
+  "milestone": null,
+  "published_at": "2026-12-15T17:38:30Z",
+  "slogan": "The showcase checks the bundles it builds",
+  "description": "vet and discovery accept the bundles a showcase of skills declares in its hugs.json and builds with Hugs: a bundle is checked as a bundle, not refused as a plugin without provenance.json. Workflows that call the action change nothing.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.2",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.2/",
+    "page": null
+  },
+  "thumb": "2026-12-15-v0.4.2.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

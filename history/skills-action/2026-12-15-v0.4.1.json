@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.1",
+  "sha": "bbe682300faf47a2935ca8533b16f7a150233f26",
+  "milestone": null,
+  "published_at": "2026-12-15T15:15:30Z",
+  "slogan": "The hub jobs follow the released tag",
+  "description": "The skill's hub jobs follow the released tag: the job hub publishes on a dispatch of the tag, hub-check checks the tag the release workflow passes, and Check skills names the showcase. Workflows that call the action change nothing.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.1",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.1/",
+    "page": null
+  },
+  "thumb": "2026-12-15-v0.4.1.png",
+  "written_by": "octomation/changelog-action@v0.3.0",
+  "neighbors": []
+}

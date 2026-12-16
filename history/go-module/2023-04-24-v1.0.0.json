@@ -3,7 +3,7 @@
   "type": "changelog",
   "kind": "release",
   "project": {
-    "name": "octomation-go-module",
+    "name": "go-module",
     "emoji": "📐",
     "about": "Template for a typical module written on Go.",
     "url": "https://go-module.octolab.org/",

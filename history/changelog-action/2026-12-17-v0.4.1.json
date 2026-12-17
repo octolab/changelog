@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.4.1",
+  "sha": "b8f84e5eb6426046b8c981df3b0ed41fc1a4f7e2",
+  "milestone": null,
+  "published_at": "2026-12-17T18:45:47Z",
+  "slogan": "The markers of the skill are v1 again",
+  "description": "The skill writes the block of AGENTS.md and the job changelog of the release workflow under the markers hub:changelog v1 and hub:announce:changelog v1 again. v0.4.0 raised both to v2, and the number of a marker moves only when it has to.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.4.1",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.4.1/",
+    "page": null
+  },
+  "thumb": "2026-12-17-v0.4.1.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": []
+}

@@ -1,4 +1,9 @@
-/.agents/
+# agents
+.agents
+.claude
+.codex
+.mcp.json
+
 /.hugs/
 /_site/
 /node_modules/

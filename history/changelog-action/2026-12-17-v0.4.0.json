@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.4.0",
+  "sha": "55f830de0fbc8d7efcec2e61962e3cfcac719266",
+  "milestone": null,
+  "published_at": "2026-12-17T17:19:31Z",
+  "slogan": "One row per changelog",
+  "description": "The release workflow lists the changelogs a release is announced in, one row each in the matrix of the job changelog that the skill writes, and connect keeps the list; the skill's flags --maker-repository and --no-maker-repository are gone.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.4.0",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-17-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.4.0",
+  "neighbors": []
+}

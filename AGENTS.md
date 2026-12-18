@@ -13,7 +13,7 @@ This repository is the changelog of OctoLab: the announcements of the releases o
 | `package.json`, `package-lock.json` | by hand | Pin changelog-action, whose package ships the check of the announcements |
 | `.github/workflows/pages.yml` | by hand | Checks, builds, guards and deploys; pins Hugs by the commit of a tag, every step pins the same commit |
 
-An announcement holds facts, never an address of a page or a command. A release has `tag` and `sha` and `milestone: null`; a `milestone` has its kebab-case key in `milestone`; a `milestone` or a `revival` has `tag`, `sha`, `links.release` and `links.notes` set to `null`. Every key is required, `null` where unknown; `neighbors` is the list of the project's other channels as the publisher passed them, `[]` in a hand-written one. An announcement the action wrote is not edited here, but to take it over when a publisher ends (`written_by: "manual"`).
+An announcement holds facts, never an address of a page or a command. A release has `tag` and `sha` and `milestone: null`; a `milestone` has its kebab-case key in `milestone`; a `milestone` or a `revival` has `tag`, `sha`, `links.release` and `links.notes` set to `null`. Every key is required, `null` where unknown; `neighbors` is the list of the project's other channels as the publisher passed them, `[]` in a hand-written one. An announcement the action wrote is not edited here, but to take it over when a publisher ends (`written_by: "manual"`), or to complete `neighbors` with the links its publisher gives for that release when it announced without them: every other byte is kept.
 
 ## Who checks what
 

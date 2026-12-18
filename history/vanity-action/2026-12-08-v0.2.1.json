@@ -24,5 +24,15 @@
   },
   "thumb": "2026-12-08-v0.2.1.png",
   "written_by": "octomation/changelog-action@v0.2.1",
-  "neighbors": []
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "vanity-action",
+      "tag": "v0.2.1",
+      "skills": [
+        "vanity-action"
+      ]
+    }
+  ]
 }

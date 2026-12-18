@@ -24,5 +24,15 @@
   },
   "thumb": "2026-12-11-v0.2.4.png",
   "written_by": "octomation/changelog-action@v0.2.2",
-  "neighbors": []
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.2.4",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
 }

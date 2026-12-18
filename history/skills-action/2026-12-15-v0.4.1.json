@@ -24,5 +24,15 @@
   },
   "thumb": "2026-12-15-v0.4.1.png",
   "written_by": "octomation/changelog-action@v0.3.0",
-  "neighbors": []
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.4.1",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
 }

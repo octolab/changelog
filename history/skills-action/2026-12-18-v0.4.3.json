@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.3",
+  "sha": "c480ba13589258abcb090bd03493c4dc6cc0048c",
+  "milestone": null,
+  "published_at": "2026-12-18T11:18:49Z",
+  "slogan": "Connect keeps what it cannot read",
+  "description": "The skill reads the inputs of a workflow written in flow style as unread, not as absent: connect leaves a job hub and a checkout of hub-check it finds as they are, and a rerun no longer brings them back to the forms of v0.4.0. The announcement of a release now carries the links of its other channels. Workflows that call the action change nothing.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.3",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.3/",
+    "page": null
+  },
+  "thumb": "2026-12-18-v0.4.3.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.4.3",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

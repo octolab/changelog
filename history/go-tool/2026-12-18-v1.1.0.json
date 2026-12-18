@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-tool",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical CLI-tool written in Go.",
+    "url": "https://go-tool.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-tool",
+  "repository_id": 229588315,
+  "tag": "v1.1.0",
+  "sha": "9f27d3564d86d0a33190220be324a2eff45411d3",
+  "milestone": null,
+  "published_at": "2026-12-18T07:02:11Z",
+  "slogan": "From a tag to the showcases",
+  "description": "A stable tag now announces the release in octolab/changelog and publishes the Formula, the install script and the card of the module through one hub workflow, CI checks what the showcases will show before the tag, and a daily doctor watches the site, the tool pins and the tokens of the hubs.",
+  "links": {
+    "release": "https://github.com/octomation/go-tool/releases/tag/v1.1.0",
+    "notes": "https://go-tool.octolab.org/changelog/v1.1.0/",
+    "page": null
+  },
+  "thumb": "2026-12-18-v1.1.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": []
+}

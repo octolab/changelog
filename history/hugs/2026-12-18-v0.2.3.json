@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.2.3",
+  "sha": "3a838ba6b2f6148f187f6b1c37db63d884e682bd",
+  "milestone": null,
+  "published_at": "2026-12-18T11:18:05Z",
+  "slogan": "An unreadable path is never a free place",
+  "description": "The survey of the skill hugs-it takes a path for free only when nothing stands there: an error of reading it other than its absence leaves the deploy unproven, with the code in the reason. The announcement of a release of Hugs now carries the links of its other channels. The commands, the kit, the schema and the contract are those of v0.2.2.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.2.3",
+    "notes": "https://hugs.octolab.net/changelog/v0.2.3/",
+    "page": null
+  },
+  "thumb": "2026-12-18-v0.2.3.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.2.3",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

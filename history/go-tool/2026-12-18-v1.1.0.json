@@ -24,5 +24,37 @@
   },
   "thumb": "2026-12-18-v1.1.0.png",
   "written_by": "octomation/changelog-action@v0.4.1",
-  "neighbors": []
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-tool",
+      "tag": "v1.1.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-tool",
+      "tag": "v1.1.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-tool",
+      "tag": "v1.1.0",
+      "module": "go.octolab.org/template/tool",
+      "main_packages": [
+        "go.octolab.org/template/tool"
+      ]
+    }
+  ]
 }

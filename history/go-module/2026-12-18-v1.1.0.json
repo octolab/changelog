@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-module",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical module written in Go.",
+    "url": "https://go-module.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-module",
+  "repository_id": 190747443,
+  "tag": "v1.1.0",
+  "sha": "d745bae9c67c2afc7cd08467f16fbdfa0457591d",
+  "milestone": null,
+  "published_at": "2026-12-18T06:54:06Z",
+  "slogan": "From a tag to the showcases",
+  "description": "A stable tag now announces the release in octolab/changelog and publishes the card of the module to go.octolab.org through one hub workflow, CI checks what the showcases will show before the tag, and a daily doctor watches the site, the tool pins and the tokens of the hubs.",
+  "links": {
+    "release": "https://github.com/octomation/go-module/releases/tag/v1.1.0",
+    "notes": "https://go-module.octolab.org/changelog/v1.1.0/",
+    "page": null
+  },
+  "thumb": "2026-12-18-v1.1.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": []
+}

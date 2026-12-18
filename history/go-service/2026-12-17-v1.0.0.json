@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-service",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical service written in Go.",
+    "url": "https://go-service.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-service",
+  "repository_id": 256576533,
+  "tag": "v1.0.0",
+  "sha": "66bd17bbaa94e2b2b9c37e53c53a89c872940c14",
+  "milestone": null,
+  "published_at": "2026-12-17T12:38:30Z",
+  "slogan": "A Go service from source to container",
+  "description": "The first stable release of the template: CI on the two latest Go releases, protobuf and tools pinned with the tool directive, documentation on Nextra 4, grouped Dependabot updates, and a GitHub release made from its note, with binaries, a Homebrew Formula and a multi-arch image.",
+  "links": {
+    "release": "https://github.com/octomation/go-service/releases/tag/v1.0.0",
+    "notes": "https://go-service.octolab.org/changelog/v1.0.0/",
+    "page": null
+  },
+  "thumb": "2026-12-17-v1.0.0.png",
+  "written_by": "octomation/changelog-action@v0.3.1",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-service",
+      "tag": "v1.0.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-service",
+      "tag": "v1.0.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-service",
+      "tag": "v1.0.0",
+      "module": "go.octolab.org/template/service",
+      "main_packages": [
+        "go.octolab.org/template/service/cmd/client",
+        "go.octolab.org/template/service/cmd/server"
+      ]
+    }
+  ]
+}

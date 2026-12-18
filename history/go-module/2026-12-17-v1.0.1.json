@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-module",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical module written in Go.",
+    "url": "https://go-module.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-module",
+  "repository_id": 190747443,
+  "tag": "v1.0.1",
+  "sha": "4e55c21aac78756ffe63579dae39d49f4bc97eb6",
+  "milestone": null,
+  "published_at": "2026-12-17T11:48:10Z",
+  "slogan": "A modern starting point for Go modules",
+  "description": "The template is brought up to date with Go and GitHub: CI on the two latest Go releases, tools pinned with the tool directive, documentation on Nextra 4, grouped Dependabot updates, and a GitHub release made from its note.",
+  "links": {
+    "release": "https://github.com/octomation/go-module/releases/tag/v1.0.1",
+    "notes": "https://go-module.octolab.org/changelog/v1.0.1/",
+    "page": null
+  },
+  "thumb": "2026-12-17-v1.0.1.png",
+  "written_by": "octomation/changelog-action@v0.3.1",
+  "neighbors": [
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-module",
+      "tag": "v1.0.1",
+      "module": "go.octolab.org/template/module",
+      "main_packages": []
+    }
+  ]
+}

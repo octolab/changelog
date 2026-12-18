@@ -1,6 +1,8 @@
 brew-action: {"1479084211": "octomation/brew-action"}
 changelog-action: {"1480960522": "octomation/changelog-action"}
 go-module: {"190747443": "octomation/go-module"}
+go-service: {"256576533": "octomation/go-service"}
+go-tool: {"229588315": "octomation/go-tool"}
 harness: {"1475521890": "lifeosm/harness"}
 hugs: {"133079269": "octolab/hugs"}
 indexit: {"1230552290": "octopot/indexit"}

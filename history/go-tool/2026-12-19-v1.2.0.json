@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-tool",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical CLI-tool written in Go.",
+    "url": "https://go-tool.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-tool",
+  "repository_id": 229588315,
+  "tag": "v1.2.0",
+  "sha": "0a925f170c3419c6d1ec4e718e67e87793e43e7f",
+  "milestone": null,
+  "published_at": "2026-12-19T07:04:05Z",
+  "slogan": "A new site in the Typical Go family",
+  "description": "The template gets a new site at go-tool.octolab.org: a landing page, documentation from the first commit to a release, and the release notes, in a theme the three templates of the Typical Go family share. The announcement of a release carries the links of the other showcases.",
+  "links": {
+    "release": "https://github.com/octomation/go-tool/releases/tag/v1.2.0",
+    "notes": "https://go-tool.octolab.org/changelog/v1.2.0/",
+    "page": null
+  },
+  "thumb": "2026-12-19-v1.2.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-tool",
+      "tag": "v1.2.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-tool",
+      "tag": "v1.2.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-tool",
+      "tag": "v1.2.0",
+      "module": "go.octolab.org/template/tool",
+      "main_packages": [
+        "go.octolab.org/template/tool"
+      ]
+    }
+  ]
+}

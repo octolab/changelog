@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-service",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical service written in Go.",
+    "url": "https://go-service.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-service",
+  "repository_id": 256576533,
+  "tag": "v1.2.0",
+  "sha": "2da6cc63908a70d9fb56f94dcfa9d31bf0d158b6",
+  "milestone": null,
+  "published_at": "2026-12-19T07:05:51Z",
+  "slogan": "A new site in the Typical Go family",
+  "description": "The template gets a new site at go-service.octolab.org: a landing page, documentation from the first commit to a release, and the release notes, in a theme the three templates of the Typical Go family share.",
+  "links": {
+    "release": "https://github.com/octomation/go-service/releases/tag/v1.2.0",
+    "notes": "https://go-service.octolab.org/changelog/v1.2.0/",
+    "page": null
+  },
+  "thumb": "2026-12-19-v1.2.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-service",
+      "tag": "v1.2.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-service",
+      "tag": "v1.2.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-service",
+      "tag": "v1.2.0",
+      "module": "go.octolab.org/template/service",
+      "main_packages": [
+        "go.octolab.org/template/service/cmd/client",
+        "go.octolab.org/template/service/cmd/server"
+      ]
+    }
+  ]
+}

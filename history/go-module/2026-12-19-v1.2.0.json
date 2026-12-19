@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-module",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical module written in Go.",
+    "url": "https://go-module.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-module",
+  "repository_id": 190747443,
+  "tag": "v1.2.0",
+  "sha": "8329e5c73e0858ddd65f9d342e858ec357dad29a",
+  "milestone": null,
+  "published_at": "2026-12-19T06:59:38Z",
+  "slogan": "A new site in the Typical Go family",
+  "description": "The template gets a new site at go-module.octolab.org: a landing page, documentation from the first commit to a release, and the release notes, in a theme the three templates of the Typical Go family share. The announcement of a release carries the links of the other showcases.",
+  "links": {
+    "release": "https://github.com/octomation/go-module/releases/tag/v1.2.0",
+    "notes": "https://go-module.octolab.org/changelog/v1.2.0/",
+    "page": null
+  },
+  "thumb": "2026-12-19-v1.2.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-module",
+      "tag": "v1.2.0",
+      "module": "go.octolab.org/template/module",
+      "main_packages": []
+    }
+  ]
+}

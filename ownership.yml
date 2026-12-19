@@ -10,9 +10,6 @@ install-action: {"1474013747": "octomation/install-action"}
 maintainer: {"325270885": "octomation/maintainer"}
 pulse: {"653571204": "octomation/pulse"}
 reminders: {"1477481831": "tact-app/reminders"}
-skills: {"1404353342": "octolab/skills"}
 skills-action: {"1424309016": "octomation/skills-action"}
-sparkle-service: {"702211960": "withsparkle/service"}
 sushi: {"1462596894": "octopot/sushi"}
-vanity: {"202669344": "octolab/vanity"}
 vanity-action: {"1455367945": "octomation/vanity-action"}

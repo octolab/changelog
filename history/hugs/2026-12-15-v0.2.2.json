@@ -7,7 +7,7 @@
     "emoji": "\ud83e\udd17",
     "about": "Hugs helps open source creators deliver value in the AI age.",
     "url": "https://hugs.octolab.net/",
-    "kind": null
+    "kind": "action"
   },
   "repository": "octolab/hugs",
   "repository_id": 133079269,

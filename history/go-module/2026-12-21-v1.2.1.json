@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-module",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical module written in Go.",
+    "url": "https://go-module.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-module",
+  "repository_id": 190747443,
+  "tag": "v1.2.1",
+  "sha": "3afdcf73778657520e662d8f6ad06421d2779d7c",
+  "milestone": null,
+  "published_at": "2026-12-21T12:40:55Z",
+  "slogan": "A site that agents and search engines read",
+  "description": "The site of the template gives every page a Markdown twin and a record of its facts, and publishes llms.txt, robots.txt, a sitemap, a feed of the releases and JSON-LD. Its commands create a private repository and name the newest release, and the build checks that a page, its twin and its record agree.",
+  "links": {
+    "release": "https://github.com/octomation/go-module/releases/tag/v1.2.1",
+    "notes": "https://go-module.octolab.org/changelog/v1.2.1/",
+    "page": null
+  },
+  "thumb": "2026-12-21-v1.2.1.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-module",
+      "tag": "v1.2.1",
+      "module": "go.octolab.org/template/module",
+      "main_packages": []
+    }
+  ]
+}

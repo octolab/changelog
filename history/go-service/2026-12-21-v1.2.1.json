@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-service",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical service written in Go.",
+    "url": "https://go-service.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-service",
+  "repository_id": 256576533,
+  "tag": "v1.2.1",
+  "sha": "f9605edd60a42b49b11e8f7cc186e0bad155e505",
+  "milestone": null,
+  "published_at": "2026-12-21T14:44:54Z",
+  "slogan": "A site that agents and search engines read",
+  "description": "The site of the template gives every page a Markdown twin and a record of its facts, and publishes llms.txt, robots.txt, a sitemap, a feed of the releases and JSON-LD. Its commands create a private repository and name the newest release, and the build checks that a page, its twin and its record agree.",
+  "links": {
+    "release": "https://github.com/octomation/go-service/releases/tag/v1.2.1",
+    "notes": "https://go-service.octolab.org/changelog/v1.2.1/",
+    "page": null
+  },
+  "thumb": "2026-12-21-v1.2.1.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-service",
+      "tag": "v1.2.1",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-service",
+      "tag": "v1.2.1",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-service",
+      "tag": "v1.2.1",
+      "module": "go.octolab.org/template/service",
+      "main_packages": [
+        "go.octolab.org/template/service/cmd/client",
+        "go.octolab.org/template/service/cmd/server"
+      ]
+    }
+  ]
+}

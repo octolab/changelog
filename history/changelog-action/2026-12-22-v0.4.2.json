@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.4.2",
+  "sha": "65ba13f8785f2f96a536a7576e2d7c816a48ba2b",
+  "milestone": null,
+  "published_at": "2026-12-22T17:05:54Z",
+  "slogan": "Guide projects through series and links",
+  "description": "The connection skill explains how to group related projects within a family and link guides for people and agents from showcase cards. Release announcements keep their existing format.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.4.2",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.4.2/",
+    "page": null
+  },
+  "thumb": "2026-12-22-v0.4.2.png",
+  "written_by": "octomation/changelog-action@v0.4.2",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "changelog-action",
+      "tag": "v0.4.2",
+      "skills": [
+        "changelog-action"
+      ]
+    }
+  ]
+}

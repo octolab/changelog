@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.3.1",
+  "sha": "760b45b68ffbcd5d00b90a4c3fbd899277ba8232",
+  "milestone": null,
+  "published_at": "2026-12-22T16:59:49Z",
+  "slogan": "Find related packages and their guides",
+  "description": "Group related packages within a family and point people and agents to their guides. Upgrade Hugs and the tap's catalog check before publishing either field.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.3.1",
+    "notes": "https://brew-action.octolab.org/changelog/v0.3.1/",
+    "page": null
+  },
+  "thumb": "2026-12-22-v0.3.1.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.3.1",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
+}

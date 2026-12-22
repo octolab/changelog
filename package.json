@@ -9,7 +9,7 @@
     "build": "node \"${HUGS:?HUGS names a checkout of octolab/hugs}/hub/hugs.mjs\" build --root . --repository octolab/changelog --out _site"
   },
   "devDependencies": {
-    "changelog-action": "github:octomation/changelog-action#230aef0dbe4a5a0ac39b7c77bf61ba1782e08988"
+    "changelog-action": "github:octomation/changelog-action#65ba13f8785f2f96a536a7576e2d7c816a48ba2b"
   },
   "engines": {
     "node": ">=22"

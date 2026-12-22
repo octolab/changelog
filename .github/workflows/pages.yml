@@ -78,7 +78,7 @@ jobs:
       # comes as a pull request of Dependabot, which builds the site with it
       # before anything is deployed.
       - name: Check the showcase
-        uses: octolab/hugs@8b2f49e5819c21d09d7facca72006fb3dbee5464 # v0.2.0
+        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
         with:
           command: check
           root: .
@@ -89,12 +89,15 @@ jobs:
       # reads it yet. A build that fails writes nothing, and what is deployed
       # stays.
       - name: Build the site
-        uses: octolab/hugs@8b2f49e5819c21d09d7facca72006fb3dbee5464 # v0.2.0
+        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
         with:
           command: build
           root: .
           out: _site
           manifest: ${{ runner.temp }}/manifest.json
+
+      - name: Check announcement and project records
+        run: node .github/scripts/records.mjs _site
 
       - name: Upload the site
         if: github.event_name != 'pull_request'
@@ -133,7 +136,7 @@ jobs:
       # rewritten main deploys with a warning), and any build once a
       # successful deployment was created after this run started.
       - name: Guard the live site
-        uses: octolab/hugs@8b2f49e5819c21d09d7facca72006fb3dbee5464 # v0.2.0
+        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
         with:
           command: guard
           started: ${{ needs.build.outputs.started }}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.4",
+  "sha": "cb81497973cdc69d287bb128bb8da3d320867750",
+  "milestone": null,
+  "published_at": "2026-12-22T16:56:49Z",
+  "slogan": "Find related tools and their guides",
+  "description": "Group related tools within a family and link to guides for people and agents. Upgrade Hugs and the showcase validator before publishing the new fields.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.4",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.4/",
+    "page": null
+  },
+  "thumb": "2026-12-22-v0.4.4.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.4.4",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

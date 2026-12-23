@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-module",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical module written in Go.",
+    "url": "https://go-module.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-module",
+  "repository_id": 190747443,
+  "tag": "v1.2.2",
+  "sha": "04f9a9d2e18a9b6e32880dc54cc6d1284d7b39f1",
+  "milestone": null,
+  "published_at": "2026-12-23T09:19:13Z",
+  "slogan": "Find the module template's guides",
+  "description": "The module template publishes its guides and series to the OctoLab hubs. Initialization removes the template's guide paths from a new module.",
+  "links": {
+    "release": "https://github.com/octomation/go-module/releases/tag/v1.2.2",
+    "notes": "https://go-module.octolab.org/changelog/v1.2.2/",
+    "page": null
+  },
+  "thumb": "2026-12-23-v1.2.2.png",
+  "written_by": "octomation/changelog-action@v0.4.2",
+  "neighbors": [
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-module",
+      "tag": "v1.2.2",
+      "module": "go.octolab.org/template/module",
+      "main_packages": []
+    }
+  ]
+}

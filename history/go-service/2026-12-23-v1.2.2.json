@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-service",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical service written in Go.",
+    "url": "https://go-service.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-service",
+  "repository_id": 256576533,
+  "tag": "v1.2.2",
+  "sha": "c01690df78c15ae2216eef3521c2d2ebe0ca7446",
+  "milestone": null,
+  "published_at": "2026-12-23T10:40:38Z",
+  "slogan": "Find the service template's guides",
+  "description": "The Go service template publishes its guides and series to the OctoLab hubs. Initialization removes the template's guide paths from a new project.",
+  "links": {
+    "release": "https://github.com/octomation/go-service/releases/tag/v1.2.2",
+    "notes": "https://go-service.octolab.org/changelog/v1.2.2/",
+    "page": null
+  },
+  "thumb": "2026-12-23-v1.2.2.png",
+  "written_by": "octomation/changelog-action@v0.4.2",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-service",
+      "tag": "v1.2.2",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-service",
+      "tag": "v1.2.2",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-service",
+      "tag": "v1.2.2",
+      "module": "go.octolab.org/template/service",
+      "main_packages": [
+        "go.octolab.org/template/service/cmd/client",
+        "go.octolab.org/template/service/cmd/server"
+      ]
+    }
+  ]
+}

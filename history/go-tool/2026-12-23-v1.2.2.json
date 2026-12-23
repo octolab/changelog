@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "go-tool",
+    "emoji": "\ud83d\udcd0",
+    "about": "Template for a typical CLI-tool written in Go.",
+    "url": "https://go-tool.octolab.org/",
+    "kind": "template"
+  },
+  "repository": "octomation/go-tool",
+  "repository_id": 229588315,
+  "tag": "v1.2.2",
+  "sha": "90f935fb2a09cb2428ffc5d42f1f9fa644cb51f2",
+  "milestone": null,
+  "published_at": "2026-12-23T09:41:49Z",
+  "slogan": "Find the tool template's guides",
+  "description": "The Go tool template publishes its guides and series to the OctoLab hubs. Initialization removes the template's guide paths from a new project.",
+  "links": {
+    "release": "https://github.com/octomation/go-tool/releases/tag/v1.2.2",
+    "notes": "https://go-tool.octolab.org/changelog/v1.2.2/",
+    "page": null
+  },
+  "thumb": "2026-12-23-v1.2.2.png",
+  "written_by": "octomation/changelog-action@v0.4.2",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "go-tool",
+      "tag": "v1.2.2",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "go-tool",
+      "tag": "v1.2.2",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "go-tool",
+      "tag": "v1.2.2",
+      "module": "go.octolab.org/template/tool",
+      "main_packages": [
+        "go.octolab.org/template/tool"
+      ]
+    }
+  ]
+}

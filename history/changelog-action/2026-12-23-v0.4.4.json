@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.4.4",
+  "sha": "6814c2f17ce97a3ff02273087e681829f1496894",
+  "milestone": null,
+  "published_at": "2026-12-23T17:50:16Z",
+  "slogan": "Share project details across Hugs",
+  "description": "Release announcements now use the Hugs rules for project kinds, descriptions, emoji and homepage links. The action and CLI ship with the same rules and schema.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.4.4",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.4.4/",
+    "page": null
+  },
+  "thumb": "2026-12-23-v0.4.4.png",
+  "written_by": "octomation/changelog-action@v0.4.4",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "changelog-action",
+      "tag": "v0.4.4",
+      "skills": [
+        "changelog-action"
+      ]
+    }
+  ]
+}

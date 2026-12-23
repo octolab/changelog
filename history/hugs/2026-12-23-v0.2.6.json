@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.2.6",
+  "sha": "9f54e246011fdef0c70fd1bb6aa1823feaa288c6",
+  "milestone": null,
+  "published_at": "2026-12-23T10:53:12Z",
+  "slogan": "Bring back template demos",
+  "description": "Find the command to create a project first, with separately labelled demo commands where available.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.2.6",
+    "notes": "https://hugs.octolab.net/changelog/v0.2.6/",
+    "page": null
+  },
+  "thumb": "2026-12-23-v0.2.6.png",
+  "written_by": "octomation/changelog-action@v0.4.3",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.2.6",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.3.2",
+  "sha": "4d22166d8a10659d1088ed9daf7fa00a868552cd",
+  "milestone": null,
+  "published_at": "2026-12-24T07:32:01Z",
+  "slogan": "Build module cards with Hugs",
+  "description": "Vanity now takes project fields and the catalog schema from one Hugs release. The action and CLI ship with the Go helper for package discovery.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.3.2",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.3.2/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.3.2.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "vanity-action",
+      "tag": "v0.3.2",
+      "skills": [
+        "vanity-action"
+      ]
+    }
+  ]
+}

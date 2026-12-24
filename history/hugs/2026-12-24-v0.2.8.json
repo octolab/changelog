@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.2.8",
+  "sha": "94105dbfd6cc8d94e4054fbc55a8df307489ace1",
+  "milestone": null,
+  "published_at": "2026-12-24T10:34:09Z",
+  "slogan": "Check publisher updates with both readers",
+  "description": "Hugs shares one build across publishers and checks sample records with the versions of the action and Hugs selected by each showcase.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.2.8",
+    "notes": "https://hugs.octolab.net/changelog/v0.2.8/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.2.8.png",
+  "written_by": "octomation/changelog-action@v0.4.3",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.2.8",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

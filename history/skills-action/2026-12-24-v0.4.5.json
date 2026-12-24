@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.5",
+  "sha": "a6ec56990d0a6c9a0feeb576bc1e4294c5a68a2c",
+  "milestone": null,
+  "published_at": "2026-12-24T08:12:39Z",
+  "slogan": "Build skill cards with Hugs",
+  "description": "Skills now takes project fields and the catalog schema from one Hugs release. The action and CLI ship with all eight commands and the inventory checks.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.5",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.5/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.4.5.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.4.5",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

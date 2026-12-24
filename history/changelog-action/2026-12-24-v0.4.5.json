@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.4.5",
+  "sha": "63a1a88ffce36c66c8f974c0628aa009e2398e07",
+  "milestone": null,
+  "published_at": "2026-12-24T10:42:20Z",
+  "slogan": "Check announcements with the action",
+  "description": "Run vet on the changelog checkout to validate the announcements, pictures and ownership file without installing the publisher.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.4.5",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.4.5/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.4.5.png",
+  "written_by": "octomation/changelog-action@v0.4.5",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "changelog-action",
+      "tag": "v0.4.5",
+      "skills": [
+        "changelog-action"
+      ]
+    }
+  ]
+}

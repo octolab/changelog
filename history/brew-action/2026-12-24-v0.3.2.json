@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.3.2",
+  "sha": "a1de9a4036850c8aa176e2e58bfe3f72f1dcff16",
+  "milestone": null,
+  "published_at": "2026-12-24T07:18:20Z",
+  "slogan": "Build tap records with Hugs",
+  "description": "Brew now takes project fields and the catalog schema from one Hugs release. The action, CLI and tap check ship ready to run.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.3.2",
+    "notes": "https://brew-action.octolab.org/changelog/v0.3.2/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.3.2.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.3.2",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.3.3",
+  "sha": "97ad485a13f7ffd0c2b9897258d6e14ce17580fe",
+  "milestone": null,
+  "published_at": "2026-12-24T11:28:58Z",
+  "slogan": "Check the Go showcase with the action",
+  "description": "Run vet on the checkout to check module entries, cards, history and ownership before building the site.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.3.3",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.3.3/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.3.3.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "vanity-action",
+      "tag": "v0.3.3",
+      "skills": [
+        "vanity-action"
+      ]
+    }
+  ]
+}

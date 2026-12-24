@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "install-action",
+    "emoji": "\ud83d\udce6",
+    "about": "Publishes the curl installer of a release.",
+    "url": "https://install-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/install-action",
+  "repository_id": 1474013747,
+  "tag": "v0.4.2",
+  "sha": "4963455fa1e140f13312666830ba264aca98320c",
+  "milestone": null,
+  "published_at": "2026-12-24T07:05:40Z",
+  "slogan": "Build installer cards with Hugs",
+  "description": "The installer publisher now takes project fields and the catalog schema from one Hugs release. The action and CLI ship ready to run.",
+  "links": {
+    "release": "https://github.com/octomation/install-action/releases/tag/v0.4.2",
+    "notes": "https://install-action.octolab.org/changelog/v0.4.2/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.4.2.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "install-action",
+      "tag": "v0.4.2",
+      "skills": [
+        "install-action"
+      ]
+    }
+  ]
+}

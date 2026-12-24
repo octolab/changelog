@@ -47,7 +47,7 @@ Then run both checks and the build ([below](#check-and-build-it)): they name any
   - **The check.** A project with announcements and no line fails the check at once, and so does an announcement, hand-written ones included, whose `repository_id` is not the id on its project's line. A line with no announcements is a reservation.
   - **Not the gate.** `PUB_CHANGELOG` never reads or writes the file: the registry admits publishers, the file holds the names.
 - **The app.** A release workflow writes here with a token of the GitHub App that is installed on this repository with Contents: write and Variables: read.
-- **The check.** `package.json` pins the action as a development dependency, and with it the command that checks the announcements: each against the contract, its place under `history/` and its picture, and every announcement against its line of `ownership.yml`. It does not read the registry.
+- **The check.** `.github/actions/reader/action.yml` pins the action, and with it the command that checks the announcements: each against the contract, its place under `history/` and its picture, and every announcement against its line of `ownership.yml`. It does not read the registry.
 
 ## The site
 
@@ -57,10 +57,9 @@ The pages are made by [octolab/hugs](https://github.com/octolab/hugs), which als
 
 ## Check and build it
 
-Node 22 or newer is enough, on macOS or Linux; both checks run `cue` v0.18.0, the one on `PATH` or a pinned release they download. Take Hugs and the action at the commits the workflow and `package.json` pin:
+Node 22 or newer is enough, on macOS or Linux; both checks run `cue` v0.18.0, the one on `PATH` or a pinned release they download. Take Hugs and the action at the commits the workflow and `.github/actions/reader/action.yml` pin:
 
 ```sh
-npm ci
 npm run check
 
 git clone https://github.com/octolab/hugs .hugs && git -C .hugs checkout <commit>

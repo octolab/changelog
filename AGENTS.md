@@ -10,7 +10,7 @@ This repository is the changelog of OctoLab: the announcements of the releases o
 | `history/<project>/<day>-<key>.json` | changelog-action, in a project's release (`publish`); by hand | One announcement, `#ChangelogVersion` of the contract. `<project>` is `project.name`, `<day>` the UTC day of `published_at`, `<key>` the tag, the milestone or `revived`. The action writes `kind: "release"` and `written_by: "octomation/changelog-action@vX.Y.Z"`; a hand-written one says `written_by: "manual"` |
 | `ownership.yml` | changelog-action, at the first publication of a project; by hand | The names this showcase holds: one line per project, `<name>: {"<repository id>": "owner/repo"}`, sorted bytewise by name, nothing else, a final newline. The action claims a free name in the commit of its first announcement and rewrites a stale label; a maintainer reserves a name by adding its line, and only removing a line frees a name. One repository may hold several projects |
 | `history/<project>/<day>-<key>.png` | the same | The picture of the announcement, named by its `thumb`; `thumb` is `null` when there is none |
-| `package.json`, `package-lock.json` | by hand | Pin changelog-action, whose package ships the check of the announcements |
+| `.github/actions/reader/action.yml` | Dependabot | Pin changelog-action for Pages and the local check |
 | `.github/workflows/pages.yml` | by hand | Checks, builds, guards and deploys; pins Hugs by the commit of a tag, every step pins the same commit |
 
 An announcement holds facts, never an address of a page or a command. A release has `tag` and `sha` and `milestone: null`; a `milestone` has its kebab-case key in `milestone`; a `milestone` or a `revival` has `tag`, `sha`, `links.release` and `links.notes` set to `null`. Every key is required, `null` where unknown; `neighbors` is the list of the project's other channels as the publisher passed them, `[]` in a hand-written one. An announcement the action wrote is not edited here, but to take it over when a publisher ends (`written_by: "manual"`), or to complete `neighbors` with the links its publisher gives for that release when it announced without them: every other byte is kept.
@@ -26,11 +26,10 @@ The guard of the deploy is Hugs's too (`command: guard`), the last step before t
 
 ## Check and build
 
-Node 22 or newer, on macOS or Linux; both checks run `cue` v0.18.0, from `PATH` or downloaded at its pin. Hugs and the action at the commits the workflow and `package.json` pin; `HUGS` names a checkout of octolab/hugs:
+Node 22 or newer, on macOS or Linux; both checks run `cue` v0.18.0, from `PATH` or downloaded at its pin. Hugs and the action at the commits the workflow and `.github/actions/reader/action.yml` pin; `HUGS` names a checkout of octolab/hugs:
 
 ```sh
 export HUGS=<checkout>
-npm ci
 npm run check
 node "$HUGS/hub/hugs.mjs" check --root . --repository octolab/changelog
 npm run build   # writes _site/

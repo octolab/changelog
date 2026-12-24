@@ -5,11 +5,8 @@
   "type": "module",
   "description": "The announcements of the releases of OctoLab's products.",
   "scripts": {
-    "check": "changelog-action check",
+    "check": "node .github/scripts/check.mjs",
     "build": "node \"${HUGS:?HUGS names a checkout of octolab/hugs}/hub/hugs.mjs\" build --root . --repository octolab/changelog --out _site"
-  },
-  "devDependencies": {
-    "changelog-action": "github:octomation/changelog-action#65ba13f8785f2f96a536a7576e2d7c816a48ba2b"
   },
   "engines": {
     "node": ">=22"

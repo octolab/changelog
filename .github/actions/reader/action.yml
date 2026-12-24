@@ -1,0 +1,9 @@
+name: Check the showcase
+description: Check the published records with the action that writes them.
+runs:
+  using: composite
+  steps:
+    - uses: octomation/changelog-action@63a1a88ffce36c66c8f974c0628aa009e2398e07 # v0.4.5
+      with:
+        command: vet
+        path: .

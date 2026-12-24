@@ -8,7 +8,7 @@ on:
       - hugs.json
       - ownership.yml
       - package.json
-      - package-lock.json
+      - .github/actions/reader/**
       - .github/workflows/pages.yml
   pull_request:
     paths:
@@ -16,7 +16,7 @@ on:
       - hugs.json
       - ownership.yml
       - package.json
-      - package-lock.json
+      - .github/actions/reader/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -66,11 +66,8 @@ jobs:
       # repository per project name. Who may publish is decided when the
       # action writes, not here. An announcement that breaks a rule stops
       # here, and what is deployed stays.
-      - name: Install the check
-        run: npm ci
-
       - name: Check the announcements
-        run: npm run check
+        uses: ./.github/actions/reader
 
       # Hugs checks the showcase against its contract: hugs.json, no trace of
       # the earlier contract, every announcement and the picture it names.
@@ -78,7 +75,7 @@ jobs:
       # comes as a pull request of Dependabot, which builds the site with it
       # before anything is deployed.
       - name: Check the showcase
-        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
+        uses: octolab/hugs@94105dbfd6cc8d94e4054fbc55a8df307489ace1 # v0.2.8
         with:
           command: check
           root: .
@@ -89,7 +86,7 @@ jobs:
       # reads it yet. A build that fails writes nothing, and what is deployed
       # stays.
       - name: Build the site
-        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
+        uses: octolab/hugs@94105dbfd6cc8d94e4054fbc55a8df307489ace1 # v0.2.8
         with:
           command: build
           root: .
@@ -136,7 +133,7 @@ jobs:
       # rewritten main deploys with a warning), and any build once a
       # successful deployment was created after this run started.
       - name: Guard the live site
-        uses: octolab/hugs@61e6277338efe8d4c83d50a399226f2b07665216 # v0.2.5
+        uses: octolab/hugs@94105dbfd6cc8d94e4054fbc55a8df307489ace1 # v0.2.8
         with:
           command: guard
           started: ${{ needs.build.outputs.started }}

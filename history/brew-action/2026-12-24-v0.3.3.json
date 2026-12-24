@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.3.3",
+  "sha": "945e7c12981a9aca88ec0a66b38658cd8180f960",
+  "milestone": null,
+  "published_at": "2026-12-24T11:39:11Z",
+  "slogan": "Check the tap with a pinned action",
+  "description": "Use vet to check the tap against its Formula and Cask files with the same action that publishes packages.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.3.3",
+    "notes": "https://brew-action.octolab.org/changelog/v0.3.3/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.3.3.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.3.3",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.4.6",
+  "sha": "1eed8361623bb773dbcd8d7a5ad8a3430193ec7c",
+  "milestone": null,
+  "published_at": "2026-12-24T11:44:29Z",
+  "slogan": "Test skill updates with both readers",
+  "description": "Hugs updates now check a sample publication with the releases of skills-action and Hugs selected by the showcase.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.4.6",
+    "notes": "https://skills-action.octolab.org/changelog/v0.4.6/",
+    "page": null
+  },
+  "thumb": "2026-12-24-v0.4.6.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.4.6",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

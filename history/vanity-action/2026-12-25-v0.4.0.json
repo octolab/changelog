@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.4.0",
+  "sha": "cd04b0a8e3ae470179bdee3d89cc14a9ec5eebaf",
+  "milestone": null,
+  "published_at": "2026-12-25T07:53:09Z",
+  "slogan": "See which Go packages get published",
+  "description": "Try public and private repositories in the lab to see which import paths each package setting exposes.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.4.0",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-25-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "vanity-action",
+      "tag": "v0.4.0",
+      "skills": [
+        "vanity-action"
+      ]
+    }
+  ]
+}

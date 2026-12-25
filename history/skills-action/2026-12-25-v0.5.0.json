@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.5.0",
+  "sha": "8cd8de170494f02393883a29004dad44610858d4",
+  "milestone": null,
+  "published_at": "2026-12-25T07:55:46Z",
+  "slogan": "See how a skill passes validation",
+  "description": "Edit a sample SKILL.md and see how its name, summary and platforms affect validation before you publish.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.5.0",
+    "notes": "https://skills-action.octolab.org/changelog/v0.5.0/",
+    "page": null
+  },
+  "thumb": "2026-12-25-v0.5.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.5.0",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

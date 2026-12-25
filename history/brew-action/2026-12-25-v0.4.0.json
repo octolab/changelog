@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.4.0",
+  "sha": "09afe1c368185ac211cbc136b3a7a9e9733420d0",
+  "milestone": null,
+  "published_at": "2026-12-25T07:45:21Z",
+  "slogan": "See how brew-action verifies a checksum",
+  "description": "Compare a sample SHA-256 digest with the release checksum and explore Formula and Cask examples.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.4.0",
+    "notes": "https://brew-action.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-25-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.4.0",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
+}

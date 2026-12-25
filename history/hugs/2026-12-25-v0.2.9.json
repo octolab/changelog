@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.2.9",
+  "sha": "28660e7fd865a05106e03fec12ebbf97bebb7f96",
+  "milestone": null,
+  "published_at": "2026-12-25T08:28:00Z",
+  "slogan": "Share the hub presentation block",
+  "description": "Publisher tests can compare their bundled hub presentation instructions with one reference in the Hugs package.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.2.9",
+    "notes": "https://hugs.octolab.net/changelog/v0.2.9/",
+    "page": null
+  },
+  "thumb": "2026-12-25-v0.2.9.png",
+  "written_by": "octomation/changelog-action@v0.4.3",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.2.9",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

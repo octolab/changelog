@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "indexit",
+    "emoji": "\ud83d\uddc3\ufe0f",
+    "about": "It's all indexed.",
+    "url": "https://indexit.octolab.org/",
+    "kind": "service"
+  },
+  "repository": "octopot/indexit",
+  "repository_id": 1230552290,
+  "tag": "v0.4.3",
+  "sha": "d4f70e7fcbe8d0ba7663de6a0deee1482da0c27f",
+  "milestone": null,
+  "published_at": "2026-12-25T13:08:45Z",
+  "slogan": "Telegram API layer 237",
+  "description": "Updated Telegram protocol support to API layer 237.",
+  "links": {
+    "release": "https://github.com/octopot/indexit/releases/tag/v0.4.3",
+    "notes": "https://indexit.octolab.org/changelog/v0.4.3/",
+    "page": null
+  },
+  "thumb": null,
+  "written_by": "octomation/changelog-action@v0.5.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "indexit",
+      "tag": "v0.4.3",
+      "package": "formula",
+      "service": true
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "indexit",
+      "tag": "v0.4.3",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "indexit",
+      "tag": "v0.4.3",
+      "skills": [
+        "indexit"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "indexit",
+      "tag": "v0.4.3",
+      "module": "go.octolab.org/toolset/indexit",
+      "main_packages": [
+        "go.octolab.org/toolset/indexit"
+      ]
+    }
+  ]
+}

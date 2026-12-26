@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "octopus",
+    "emoji": "\ud83d\udc19",
+    "about": "iOS app for LifeOS from OctoLab",
+    "url": "https://octopus.octolab.org/",
+    "kind": "app"
+  },
+  "repository": "octopot/octopus",
+  "repository_id": 86431627,
+  "tag": "v0.0.1",
+  "sha": "8bfc2dab8159769a991817e081716ebae6257e48",
+  "milestone": null,
+  "published_at": "2026-12-26T18:27:24Z",
+  "slogan": "The first source release",
+  "description": "Preview Apple Health history on iPhone and try exporting selected metrics to a Mac with an indexit development build.",
+  "links": {
+    "release": "https://github.com/octopot/octopus/releases/tag/v0.0.1",
+    "notes": "https://octopus.octolab.org/changelog/v0.0.1/",
+    "page": null
+  },
+  "thumb": "2026-12-26-v0.0.1.png",
+  "written_by": "octomation/changelog-action@v0.5.0",
+  "neighbors": [
+    {
+      "type": "changelog",
+      "showcase": "octopot/kamil.samigullin.info",
+      "name": "octopus",
+      "tag": "v0.0.1",
+      "notes": "https://octopus.octolab.org/changelog/v0.0.1/",
+      "slogan": "The first source release"
+    }
+  ]
+}

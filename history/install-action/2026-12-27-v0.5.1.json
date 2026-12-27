@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "install-action",
+    "emoji": "\ud83d\udce6",
+    "about": "Publishes the curl installer of a release.",
+    "url": "https://install-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/install-action",
+  "repository_id": 1474013747,
+  "tag": "v0.5.1",
+  "sha": "44d8f5bad762cd61b0964db3ceef4ba6649afa32",
+  "milestone": null,
+  "published_at": "2026-12-27T11:20:49Z",
+  "slogan": "Rust builds get an installer too",
+  "description": "A GoReleaser project that builds with Rust, builder: rust, gets its installer with the same checks as one that builds with Go: its targets are read as GoReleaser reads them, its platforms named as those of Go, darwin/arm64, and what the installer could not tell apart is refused. Workflows that call the action and catalogs that pin its check change nothing.",
+  "links": {
+    "release": "https://github.com/octomation/install-action/releases/tag/v0.5.1",
+    "notes": "https://install-action.octolab.org/changelog/v0.5.1/",
+    "page": null
+  },
+  "thumb": "2026-12-27-v0.5.1.png",
+  "written_by": "octomation/changelog-action@v0.4.1",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "install-action",
+      "tag": "v0.5.1",
+      "skills": [
+        "install-action"
+      ]
+    }
+  ]
+}

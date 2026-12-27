@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "changelog-action",
+    "emoji": "\ud83d\udce3",
+    "about": "Publishes the announcement of a release.",
+    "url": "https://changelog-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/changelog-action",
+  "repository_id": 1480960522,
+  "tag": "v0.6.0",
+  "sha": "76d4071177d0a99efe8cc3e584a1cac0d59d0aa5",
+  "milestone": null,
+  "published_at": "2026-12-27T19:20:22Z",
+  "slogan": "Zero-network check from local inputs",
+  "description": "Pure, zero-network command: check and preview from explicit local JSON inputs, pure-JS schema validation, and ownership.yml relabeling on rerun.",
+  "links": {
+    "release": "https://github.com/octomation/changelog-action/releases/tag/v0.6.0",
+    "notes": "https://changelog-action.octolab.org/changelog/v0.6.0/",
+    "page": null
+  },
+  "thumb": "2026-12-27-v0.6.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "changelog-action",
+      "tag": "v0.6.0",
+      "skills": [
+        "changelog-action"
+      ]
+    }
+  ]
+}

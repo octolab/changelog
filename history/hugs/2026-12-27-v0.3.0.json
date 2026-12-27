@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.3.0",
+  "sha": "7fcf3a50181f8694f504edc460650fa691c0ed45",
+  "milestone": null,
+  "published_at": "2026-12-27T18:57:35Z",
+  "slogan": "Identity by ID and zero-network event checks",
+  "description": "Hugs keys passports, feeds and repository facts by repository_id with numeric ID fallback, and exports @octolab/hugs/event for zero-network publisher checks.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.3.0",
+    "notes": "https://hugs.octolab.net/changelog/v0.3.0/",
+    "page": null
+  },
+  "thumb": "2026-12-27-v0.3.0.png",
+  "written_by": "octomation/changelog-action@v0.4.3",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.3.0",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

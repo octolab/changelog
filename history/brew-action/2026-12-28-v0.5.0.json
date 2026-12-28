@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "brew-action",
+    "emoji": "\ud83c\udf7b",
+    "about": "Publishes the Homebrew Formula of a release.",
+    "url": "https://brew-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/brew-action",
+  "repository_id": 1479084211,
+  "tag": "v0.5.0",
+  "sha": "02c3a4ad112c73337c400a738c0672d131683615",
+  "milestone": null,
+  "published_at": "2026-12-28T04:31:50Z",
+  "slogan": "Shared event contract and zero-cron CI",
+  "description": "Shared zero-network event input contract for command: check, offline bundled subprocess verification, and removal of monthly cron schedules from CI and docs workflows.",
+  "links": {
+    "release": "https://github.com/octomation/brew-action/releases/tag/v0.5.0",
+    "notes": "https://brew-action.octolab.org/changelog/v0.5.0/",
+    "page": null
+  },
+  "thumb": "2026-12-28-v0.5.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "brew-action",
+      "tag": "v0.5.0",
+      "skills": [
+        "brew-action"
+      ]
+    }
+  ]
+}

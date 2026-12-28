@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.6.0",
+  "sha": "5a07de8602c9db6258f7ff9df641c635677c15a1",
+  "milestone": null,
+  "published_at": "2026-12-28T05:16:23Z",
+  "slogan": "Zero-network check from local inputs",
+  "description": "Pure, zero-network command: check from explicit local event or repository JSON inputs, strict foreign-input rejection, and updated skills-action connector templates.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.6.0",
+    "notes": "https://skills-action.octolab.org/changelog/v0.6.0/",
+    "page": null
+  },
+  "thumb": "2026-12-28-v0.6.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.6.0",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "install-action",
+    "emoji": "\ud83d\udce6",
+    "about": "Publishes the curl installer of a release.",
+    "url": "https://install-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/install-action",
+  "repository_id": 1474013747,
+  "tag": "v0.6.0",
+  "sha": "c1f6e7e84fda32832e4e9ea0ec20ddca15bcd870",
+  "milestone": null,
+  "published_at": "2026-12-28T04:57:37Z",
+  "slogan": "Zero-network check from local inputs",
+  "description": "Pure, zero-network check from explicit local event or repository JSON inputs, pure-JS YAML parsing without lazy cue download, and dedicated verify-dist CLI subcommand.",
+  "links": {
+    "release": "https://github.com/octomation/install-action/releases/tag/v0.6.0",
+    "notes": "https://install-action.octolab.org/changelog/v0.6.0/",
+    "page": null
+  },
+  "thumb": "2026-12-28-v0.6.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "install-action",
+      "tag": "v0.6.0",
+      "skills": [
+        "install-action"
+      ]
+    }
+  ]
+}

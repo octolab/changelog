@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "vanity-action",
+    "emoji": "\ud83e\udd34",
+    "about": "Publishes the Go module of a release.",
+    "url": "https://vanity-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/vanity-action",
+  "repository_id": 1455367945,
+  "tag": "v0.5.0",
+  "sha": "d4f69ef39b6f3463c762a035594d705ad144cdd1",
+  "milestone": null,
+  "published_at": "2026-12-28T05:08:03Z",
+  "slogan": "Zero-network check from local inputs",
+  "description": "Pure, zero-network check from local event or repository JSON inputs, strict repository metadata validation, local tag fallback, and updated hub check template.",
+  "links": {
+    "release": "https://github.com/octomation/vanity-action/releases/tag/v0.5.0",
+    "notes": "https://vanity-action.octolab.org/changelog/v0.5.0/",
+    "page": null
+  },
+  "thumb": "2026-12-28-v0.5.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "vanity-action",
+      "tag": "v0.5.0",
+      "skills": [
+        "vanity-action"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "reminders",
+    "emoji": "\ud83d\udcc5",
+    "about": "AI-native reminders.",
+    "url": "https://reminders.octolab.org/",
+    "kind": "service"
+  },
+  "repository": "tact-app/reminders",
+  "repository_id": 1477481831,
+  "tag": "v0.1.1",
+  "sha": "66a7d6d49d04624b19b26a7767732ecd2de85f8a",
+  "milestone": null,
+  "published_at": "2026-12-29T09:54:33Z",
+  "slogan": "A shorter name for the CLI skill",
+  "description": "Use reminders:cli for everyday work and reminders:sync for Apple Reminders transfers. Find old standalone copies before retiring them.",
+  "links": {
+    "release": "https://github.com/tact-app/reminders/releases/tag/v0.1.1",
+    "notes": "https://reminders.octolab.org/changelog/v0.1.1/",
+    "page": null
+  },
+  "thumb": "2026-12-29-v0.1.1.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "reminders",
+      "tag": "v0.1.1",
+      "package": "formula",
+      "service": true
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "reminders",
+      "tag": "v0.1.1",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "reminders",
+      "tag": "v0.1.1",
+      "skills": [
+        "cli",
+        "sync"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "reminders",
+      "tag": "v0.1.1",
+      "module": "go.octolab.org/tact/reminders",
+      "main_packages": [
+        "go.octolab.org/tact/reminders/cmd/reminders",
+        "go.octolab.org/tact/reminders/cmd/remindersctl"
+      ]
+    }
+  ]
+}

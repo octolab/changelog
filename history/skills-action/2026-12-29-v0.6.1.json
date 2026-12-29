@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.6.1",
+  "sha": "906953f91edd5919b29e5ff4e3f4613bc0440835",
+  "milestone": null,
+  "published_at": "2026-12-29T06:38:24Z",
+  "slogan": "Choose the primary skill",
+  "description": "Breaking patch. Choose the primary skill independently of the plugin name and pass every skill in order to check, link and publish.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.6.1",
+    "notes": "https://skills-action.octolab.org/changelog/v0.6.1/",
+    "page": null
+  },
+  "thumb": "2026-12-29-v0.6.1.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.6.1",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}

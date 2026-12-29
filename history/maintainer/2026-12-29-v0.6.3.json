@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "maintainer",
+    "emoji": "\ud83d\udc68\u200d\ud83d\udd27",
+    "about": "Contribution assistant for open-source projects.",
+    "url": "https://maintainer.octolab.org/",
+    "kind": "service"
+  },
+  "repository": "octomation/maintainer",
+  "repository_id": 325270885,
+  "tag": "v0.6.3",
+  "sha": "0f5c787752b1131b03d1881da037a88f2e1a4882",
+  "milestone": null,
+  "published_at": "2026-12-29T11:35:44Z",
+  "slogan": "Three skills, one plugin",
+  "description": "The maintainer plugin adds a release checklist and renames its CLI skill to cli, with a warning for old standalone copies.",
+  "links": {
+    "release": "https://github.com/octomation/maintainer/releases/tag/v0.6.3",
+    "notes": "https://maintainer.octolab.org/changelog/v0.6.3/",
+    "page": null
+  },
+  "thumb": "2026-12-29-v0.6.3.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "maintainer",
+      "tag": "v0.6.3",
+      "package": "formula",
+      "service": true
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "maintainer",
+      "tag": "v0.6.3",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "maintainer",
+      "tag": "v0.6.3",
+      "skills": [
+        "cli",
+        "review",
+        "release"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "maintainer",
+      "tag": "v0.6.3",
+      "module": "go.octolab.org/toolset/maintainer",
+      "main_packages": [
+        "go.octolab.org/toolset/maintainer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "harness",
+    "emoji": "\ud83e\udea2",
+    "about": "A thin harness for Antigravity CLI and Codex.",
+    "url": "https://harness.octolab.org/",
+    "kind": "cli"
+  },
+  "repository": "lifeosm/harness",
+  "repository_id": 1475521890,
+  "tag": "v0.3.0",
+  "sha": "26bb133b19d8e38691b016a17d43618a9f846c62",
+  "milestone": null,
+  "published_at": "2026-12-31T16:04:17Z",
+  "slogan": "Time to declaude",
+  "description": "Run harness with agy to mark Antigravity CLI sessions, keep notes and resume from your Logbook. Claude Code still works. Its launcher prints a warning with a link to the project\u2019s position.",
+  "links": {
+    "release": "https://github.com/lifeosm/harness/releases/tag/v0.3.0",
+    "notes": "https://harness.octolab.org/changelog/v0.3.0/",
+    "page": null
+  },
+  "thumb": "2026-12-31-v0.3.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "harness",
+      "tag": "v0.3.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "harness",
+      "tag": "v0.3.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "hugs",
+    "emoji": "\ud83e\udd17",
+    "about": "Hugs helps open source creators deliver value in the AI age.",
+    "url": "https://hugs.octolab.net/",
+    "kind": "action"
+  },
+  "repository": "octolab/hugs",
+  "repository_id": 133079269,
+  "tag": "v0.4.0",
+  "sha": "7fbbb86f00c5521fe08ff243d4ae1cc403cae3cb",
+  "milestone": null,
+  "published_at": "2026-12-31T18:52:31Z",
+  "slogan": "Install skills with Antigravity",
+  "description": "Install one plugin or the whole Hugs family directly from GitHub. Each bundle now includes a native Antigravity manifest.",
+  "links": {
+    "release": "https://github.com/octolab/hugs/releases/tag/v0.4.0",
+    "notes": "https://hugs.octolab.net/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2026-12-31-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "hugs-it",
+      "tag": "v0.4.0",
+      "skills": [
+        "hugs-it"
+      ]
+    }
+  ]
+}

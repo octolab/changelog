@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "harness",
+    "emoji": "\ud83e\udea2",
+    "about": "A thin harness for Antigravity CLI and Codex.",
+    "url": "https://harness.octolab.org/",
+    "kind": "cli"
+  },
+  "repository": "lifeosm/harness",
+  "repository_id": 1475521890,
+  "tag": "v0.4.0",
+  "sha": "48d101ec7034f740b881deeb31d205ed5b2c23ce",
+  "milestone": null,
+  "published_at": "2027-01-01T19:29:44Z",
+  "slogan": "One place to resume",
+  "description": "Find a session across Antigravity CLI, Codex and Claude Code by project, title or verdict. Archive it locally and restore it when you need it.",
+  "links": {
+    "release": "https://github.com/lifeosm/harness/releases/tag/v0.4.0",
+    "notes": "https://harness.octolab.org/changelog/v0.4.0/",
+    "page": null
+  },
+  "thumb": "2027-01-01-v0.4.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "harness",
+      "tag": "v0.4.0",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "harness",
+      "tag": "v0.4.0",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64"
+      ]
+    }
+  ]
+}

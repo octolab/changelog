@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "harness",
+    "emoji": "\ud83e\udea2",
+    "about": "A thin harness for Antigravity CLI and Codex.",
+    "url": "https://harness.octolab.org/",
+    "kind": "cli"
+  },
+  "repository": "lifeosm/harness",
+  "repository_id": 1475521890,
+  "tag": "v0.3.1",
+  "sha": "c7ebf0f616c095e6ad1950477a3b1400f493e9f4",
+  "milestone": null,
+  "published_at": "2027-01-01T16:28:18Z",
+  "slogan": "Clearer agy launches",
+  "description": "harness gives Antigravity CLI more time to start and tells you why it left out --yolo.",
+  "links": {
+    "release": "https://github.com/lifeosm/harness/releases/tag/v0.3.1",
+    "notes": "https://harness.octolab.org/changelog/v0.3.1/",
+    "page": null
+  },
+  "thumb": "2027-01-01-v0.3.1.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "harness",
+      "tag": "v0.3.1",
+      "package": "formula",
+      "service": false
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "harness",
+      "tag": "v0.3.1",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64"
+      ]
+    }
+  ]
+}

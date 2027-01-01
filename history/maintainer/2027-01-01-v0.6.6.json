@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "maintainer",
+    "emoji": "\ud83d\udc68\u200d\ud83d\udd27",
+    "about": "Contribution assistant for open-source projects.",
+    "url": "https://maintainer.octolab.org/",
+    "kind": "service"
+  },
+  "repository": "octomation/maintainer",
+  "repository_id": 325270885,
+  "tag": "v0.6.6",
+  "sha": "c35451ff25e211bb1ed6460aa3bd981c74c8694f",
+  "milestone": null,
+  "published_at": "2027-01-01T16:04:15Z",
+  "slogan": "Use today\u2019s remaining slots",
+  "description": "Forecast and publish commits after a same-day commit, up to the current second in UTC.",
+  "links": {
+    "release": "https://github.com/octomation/maintainer/releases/tag/v0.6.6",
+    "notes": "https://maintainer.octolab.org/changelog/v0.6.6/",
+    "page": null
+  },
+  "thumb": "2027-01-01-v0.6.6.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "brew",
+      "showcase": "octolab/homebrew-tap",
+      "name": "maintainer",
+      "tag": "v0.6.6",
+      "package": "formula",
+      "service": true
+    },
+    {
+      "type": "install",
+      "showcase": "octolab/install",
+      "name": "maintainer",
+      "tag": "v0.6.6",
+      "since": null,
+      "platforms": [
+        "darwin/amd64",
+        "darwin/arm64",
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "maintainer",
+      "tag": "v0.6.6",
+      "skills": [
+        "cli",
+        "review",
+        "release",
+        "contribute"
+      ]
+    },
+    {
+      "type": "vanity",
+      "showcase": "octolab/vanity",
+      "name": "maintainer",
+      "tag": "v0.6.6",
+      "module": "go.octolab.org/toolset/maintainer",
+      "main_packages": [
+        "go.octolab.org/toolset/maintainer"
+      ]
+    }
+  ]
+}

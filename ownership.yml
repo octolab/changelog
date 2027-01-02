@@ -5,7 +5,7 @@ go-service: {"256576533": "octomation/go-service"}
 go-tool: {"229588315": "octomation/go-tool"}
 harness: {"1475521890": "lifeosm/harness"}
 hugs: {"133079269": "octolab/hugs"}
-indexit: {"1230552290": "octopot/indexit"}
+indexit: {"1230552290": "lifeosm/indexit"}
 install-action: {"1474013747": "octomation/install-action"}
 maintainer: {"325270885": "octomation/maintainer"}
 octopus: {"86431627": "octopot/octopus"}

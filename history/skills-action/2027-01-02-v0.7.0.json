@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "changelog",
+  "kind": "release",
+  "project": {
+    "name": "skills-action",
+    "emoji": "\ud83d\udcda",
+    "about": "Publishes the agent skills of a release.",
+    "url": "https://skills-action.octolab.org/",
+    "kind": "action"
+  },
+  "repository": "octomation/skills-action",
+  "repository_id": 1424309016,
+  "tag": "v0.7.0",
+  "sha": "3d2156e58aac7fc84006c62f1599812ed24a2c42",
+  "milestone": null,
+  "published_at": "2027-01-02T11:06:03Z",
+  "slogan": "Publish native Antigravity plugins",
+  "description": "Publish native Antigravity plugins alongside Claude Code plugins and reject skill bodies that would be truncated.",
+  "links": {
+    "release": "https://github.com/octomation/skills-action/releases/tag/v0.7.0",
+    "notes": "https://skills-action.octolab.org/changelog/v0.7.0/",
+    "page": null
+  },
+  "thumb": "2027-01-02-v0.7.0.png",
+  "written_by": "octomation/changelog-action@v0.6.0",
+  "neighbors": [
+    {
+      "type": "skills",
+      "showcase": "octolab/skills",
+      "name": "skills-action",
+      "tag": "v0.7.0",
+      "skills": [
+        "skills-action"
+      ]
+    }
+  ]
+}
